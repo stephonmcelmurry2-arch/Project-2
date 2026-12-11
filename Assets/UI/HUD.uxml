@@ -1,0 +1,6 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:GroupBox style="height: 50px; width: 250px;">
+        <ui:Label text="Health" enable-rich-text="false" style="-unity-font-definition: url(&quot;project://database/Assets/UI/Fonts/PixelText.ttf?fileID=12800000&amp;guid=295d84c967951b14db3e38509ee2e7d2&amp;type=3#PixelText&quot;); font-size: 32px; height: 21px; -unity-text-align: lower-left; color: rgb(255, 0, 0);"/>
+        <ui:ProgressBar value="22" title="" style="color: rgb(255, 0, 0); border-left-color: rgb(255, 0, 0); border-right-color: rgb(255, 0, 0); border-top-color: rgb(255, 0, 0); border-bottom-color: rgb(255, 0, 0);"/>
+    </ui:GroupBox>
+</ui:UXML>

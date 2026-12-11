@@ -5,6 +5,7 @@ public class PlayerController : MonoBehaviour
 {
     private InputActionMap playerActionMap;
     private InputAction moveAction;
+    private Animator animator;
     [Range(0, .3f)] [SerializeField] private float mMovementSmoothing = .05f;
     [SerializeField] private float movementSpeed; 
 
@@ -19,6 +20,7 @@ public class PlayerController : MonoBehaviour
         
         playerActionMap.actionTriggered += ExecutePlayerControl;
         rigidBody = GetComponent<Rigidbody2D>();
+        animator = GetComponent<Animator>();
     }
     
     void FixedUpdate()
@@ -29,7 +31,16 @@ public class PlayerController : MonoBehaviour
 
     void ExecutePlayerControl(InputAction.CallbackContext ctx)
     {
+        animator.SetBool("isWalking", true);
+        if (ctx.canceled)
+        {
+            animator.SetBool("isWalking", false);
+            animator.SetFloat("LastInputX", movement.x);
+            animator.SetFloat("LastInputY", movement.y);
+        }
         Vector2 moveValue = moveAction.ReadValue<Vector2>();
+        animator.SetFloat("InputX", moveValue.x);
+        animator.SetFloat("InputY", moveValue.y);
         movement = moveValue.normalized;
         // Vector2 newPosition = rigidBody.position + moveValue;
         // this.transform.position = Vector2.MoveTowards(this.transform.position, newPosition, 10f * Time.deltaTime);

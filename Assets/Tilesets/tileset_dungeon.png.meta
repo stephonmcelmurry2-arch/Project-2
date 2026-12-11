@@ -76,7 +76,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -90,7 +90,7 @@ TextureImporter:
   spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -116,7 +116,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -150,6 +150,19 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
@@ -157,10 +170,10 @@ TextureImporter:
       name: tileset_dungeon_0
       rect:
         serializedVersion: 2
-        x: 26
-        y: 159
-        width: 44
-        height: 97
+        x: 0
+        y: 224
+        width: 32
+        height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -179,10 +192,10 @@ TextureImporter:
       name: tileset_dungeon_1
       rect:
         serializedVersion: 2
-        x: 95
-        y: 159
-        width: 34
-        height: 97
+        x: 32
+        y: 224
+        width: 32
+        height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -201,10 +214,10 @@ TextureImporter:
       name: tileset_dungeon_2
       rect:
         serializedVersion: 2
-        x: 162
-        y: 195
-        width: 29
-        height: 54
+        x: 64
+        y: 224
+        width: 32
+        height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -223,10 +236,10 @@ TextureImporter:
       name: tileset_dungeon_3
       rect:
         serializedVersion: 2
-        x: 199
-        y: 228
-        width: 22
-        height: 13
+        x: 96
+        y: 224
+        width: 32
+        height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -245,10 +258,10 @@ TextureImporter:
       name: tileset_dungeon_4
       rect:
         serializedVersion: 2
-        x: 229
-        y: 228
-        width: 23
-        height: 25
+        x: 160
+        y: 224
+        width: 32
+        height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -267,10 +280,10 @@ TextureImporter:
       name: tileset_dungeon_5
       rect:
         serializedVersion: 2
-        x: 196
-        y: 200
-        width: 22
-        height: 14
+        x: 192
+        y: 224
+        width: 32
+        height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -289,10 +302,10 @@ TextureImporter:
       name: tileset_dungeon_6
       rect:
         serializedVersion: 2
-        x: 225
-        y: 205
-        width: 14
-        height: 16
+        x: 224
+        y: 224
+        width: 32
+        height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -311,10 +324,10 @@ TextureImporter:
       name: tileset_dungeon_7
       rect:
         serializedVersion: 2
-        x: 242
-        y: 200
-        width: 8
-        height: 10
+        x: 0
+        y: 192
+        width: 32
+        height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -333,10 +346,10 @@ TextureImporter:
       name: tileset_dungeon_8
       rect:
         serializedVersion: 2
-        x: 207
-        y: 195
-        width: 10
-        height: 6
+        x: 64
+        y: 192
+        width: 32
+        height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -355,10 +368,10 @@ TextureImporter:
       name: tileset_dungeon_9
       rect:
         serializedVersion: 2
-        x: 164
-        y: 162
-        width: 25
-        height: 30
+        x: 96
+        y: 192
+        width: 32
+        height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -377,10 +390,10 @@ TextureImporter:
       name: tileset_dungeon_10
       rect:
         serializedVersion: 2
-        x: 195
-        y: 164
-        width: 26
-        height: 22
+        x: 160
+        y: 192
+        width: 32
+        height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -399,10 +412,10 @@ TextureImporter:
       name: tileset_dungeon_11
       rect:
         serializedVersion: 2
-        x: 224
-        y: 177
-        width: 11
-        height: 10
+        x: 192
+        y: 192
+        width: 32
+        height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -421,10 +434,10 @@ TextureImporter:
       name: tileset_dungeon_12
       rect:
         serializedVersion: 2
-        x: 225
-        y: 162
-        width: 30
-        height: 19
+        x: 224
+        y: 192
+        width: 32
+        height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -444,7 +457,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 96
+        y: 160
         width: 32
         height: 32
       alignment: 0
@@ -466,7 +479,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 32
-        y: 96
+        y: 160
         width: 32
         height: 32
       alignment: 0
@@ -488,7 +501,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 64
-        y: 96
+        y: 160
         width: 32
         height: 32
       alignment: 0
@@ -509,8 +522,8 @@ TextureImporter:
       name: tileset_dungeon_16
       rect:
         serializedVersion: 2
-        x: 0
-        y: 64
+        x: 96
+        y: 160
         width: 32
         height: 32
       alignment: 0
@@ -531,8 +544,8 @@ TextureImporter:
       name: tileset_dungeon_17
       rect:
         serializedVersion: 2
-        x: 32
-        y: 64
+        x: 160
+        y: 160
         width: 32
         height: 32
       alignment: 0
@@ -553,8 +566,8 @@ TextureImporter:
       name: tileset_dungeon_18
       rect:
         serializedVersion: 2
-        x: 64
-        y: 64
+        x: 192
+        y: 160
         width: 32
         height: 32
       alignment: 0
@@ -575,8 +588,8 @@ TextureImporter:
       name: tileset_dungeon_19
       rect:
         serializedVersion: 2
-        x: 0
-        y: 32
+        x: 224
+        y: 160
         width: 32
         height: 32
       alignment: 0
@@ -597,8 +610,8 @@ TextureImporter:
       name: tileset_dungeon_20
       rect:
         serializedVersion: 2
-        x: 32
-        y: 32
+        x: 0
+        y: 96
         width: 32
         height: 32
       alignment: 0
@@ -619,8 +632,8 @@ TextureImporter:
       name: tileset_dungeon_21
       rect:
         serializedVersion: 2
-        x: 64
-        y: 32
+        x: 32
+        y: 96
         width: 32
         height: 32
       alignment: 0
@@ -641,8 +654,8 @@ TextureImporter:
       name: tileset_dungeon_22
       rect:
         serializedVersion: 2
-        x: 96
-        y: 32
+        x: 64
+        y: 96
         width: 32
         height: 32
       alignment: 0
@@ -664,7 +677,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 96
-        y: 64
+        y: 96
         width: 32
         height: 32
       alignment: 0
@@ -685,7 +698,7 @@ TextureImporter:
       name: tileset_dungeon_24
       rect:
         serializedVersion: 2
-        x: 96
+        x: 128
         y: 96
         width: 32
         height: 32
@@ -707,7 +720,7 @@ TextureImporter:
       name: tileset_dungeon_25
       rect:
         serializedVersion: 2
-        x: 128
+        x: 160
         y: 96
         width: 32
         height: 32
@@ -729,8 +742,8 @@ TextureImporter:
       name: tileset_dungeon_26
       rect:
         serializedVersion: 2
-        x: 128
-        y: 64
+        x: 192
+        y: 96
         width: 32
         height: 32
       alignment: 0
@@ -751,8 +764,8 @@ TextureImporter:
       name: tileset_dungeon_27
       rect:
         serializedVersion: 2
-        x: 128
-        y: 32
+        x: 0
+        y: 64
         width: 32
         height: 32
       alignment: 0
@@ -773,8 +786,8 @@ TextureImporter:
       name: tileset_dungeon_28
       rect:
         serializedVersion: 2
-        x: 160
-        y: 96
+        x: 32
+        y: 64
         width: 32
         height: 32
       alignment: 0
@@ -795,8 +808,8 @@ TextureImporter:
       name: tileset_dungeon_29
       rect:
         serializedVersion: 2
-        x: 192
-        y: 96
+        x: 64
+        y: 64
         width: 32
         height: 32
       alignment: 0
@@ -817,7 +830,7 @@ TextureImporter:
       name: tileset_dungeon_30
       rect:
         serializedVersion: 2
-        x: 192
+        x: 96
         y: 64
         width: 32
         height: 32
@@ -839,7 +852,7 @@ TextureImporter:
       name: tileset_dungeon_31
       rect:
         serializedVersion: 2
-        x: 160
+        x: 128
         y: 64
         width: 32
         height: 32
@@ -862,7 +875,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 160
-        y: 32
+        y: 64
         width: 32
         height: 32
       alignment: 0
@@ -884,7 +897,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 192
-        y: 32
+        y: 64
         width: 32
         height: 32
       alignment: 0
@@ -906,7 +919,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 0
+        y: 32
         width: 32
         height: 32
       alignment: 0
@@ -928,7 +941,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 32
-        y: 0
+        y: 32
         width: 32
         height: 32
       alignment: 0
@@ -950,7 +963,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 64
-        y: 0
+        y: 32
         width: 32
         height: 32
       alignment: 0
@@ -972,7 +985,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 96
-        y: 0
+        y: 32
         width: 32
         height: 32
       alignment: 0
@@ -994,7 +1007,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 128
-        y: 0
+        y: 32
         width: 32
         height: 32
       alignment: 0
@@ -1016,7 +1029,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 160
-        y: 0
+        y: 32
         width: 32
         height: 32
       alignment: 0
@@ -1038,7 +1051,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 192
-        y: 0
+        y: 32
         width: 32
         height: 32
       alignment: 0
@@ -1059,7 +1072,7 @@ TextureImporter:
       name: tileset_dungeon_41
       rect:
         serializedVersion: 2
-        x: 224
+        x: 0
         y: 0
         width: 32
         height: 32
@@ -1077,6 +1090,160 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: tileset_dungeon_42
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f4daaca8a0de024f835c5f1dfd3ee0b
+      internalID: 706537930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_dungeon_43
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa3ea675c89f6f54aac41993ad9321e2
+      internalID: -465818833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_dungeon_44
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b75482706428fd4ba8567815c9abc70
+      internalID: 105512187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_dungeon_45
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a9885cc666ba744e9b14e0acb026399
+      internalID: -206056108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_dungeon_46
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70fa72d38e8cac94b965aaa2cd5854dd
+      internalID: -104561984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_dungeon_47
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32ad0ef7ed71abb4bb3e0556b7c7a57d
+      internalID: -1142936419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_dungeon_48
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f064c9a407beac4ca4ac657713fdaad
+      internalID: 1138427991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -1089,7 +1256,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       tileset_dungeon_0: -4170555087457116640
       tileset_dungeon_1: 4693019658330564282
@@ -1128,6 +1297,13 @@ TextureImporter:
       tileset_dungeon_4: -1586751073771575769
       tileset_dungeon_40: -1207947985
       tileset_dungeon_41: 2011717651
+      tileset_dungeon_42: 706537930
+      tileset_dungeon_43: -465818833
+      tileset_dungeon_44: 105512187
+      tileset_dungeon_45: -206056108
+      tileset_dungeon_46: -104561984
+      tileset_dungeon_47: -1142936419
+      tileset_dungeon_48: 1138427991
       tileset_dungeon_5: 3483803907885721410
       tileset_dungeon_6: 9027350698208149292
       tileset_dungeon_7: -6493159094153906343
