@@ -1,3 +1,5 @@
+using System.Collections.Generic;
+using DefaultNamespace;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -5,6 +7,7 @@ public class PlayerController : MonoBehaviour
 {
     private InputActionMap playerActionMap;
     private InputAction moveAction;
+    private InputAction attackAction;
     private Animator animator;
     [Range(0, .3f)] [SerializeField] private float mMovementSmoothing = .05f;
     [SerializeField] private float movementSpeed; 
@@ -12,11 +15,26 @@ public class PlayerController : MonoBehaviour
     private Rigidbody2D rigidBody;
     private Vector2 movement;
     private Vector3 currVelocity = Vector3.zero;
+
+    private GameObject equippedWeaponObject;
+    [SerializeField] private GameObject mainHand; 
+    public WeaponItem primaryWeapon;
+    public WeaponItem secondaryWeapon;
+    
+    private ActiveWeapon activeWeapon;
+    
+    private enum ActiveWeapon
+    {
+        PRIMARY, SECONDARY
+    } 
+    
+    public List<PlayerPerk> primaryPerks;
     
     void Awake()
     {
         playerActionMap = InputSystem.actions.FindActionMap("Player");
         moveAction = InputSystem.actions.FindAction("Move");
+        attackAction = InputSystem.actions.FindAction("Fire");
         
         playerActionMap.actionTriggered += ExecutePlayerControl;
         rigidBody = GetComponent<Rigidbody2D>();
@@ -26,6 +44,8 @@ public class PlayerController : MonoBehaviour
     void FixedUpdate()
     {
         // Apply movement using physics
+        // rigidBody.linearVelocity += movement * (movementSpeed * Time.fixedDeltaTime);
+        
         rigidBody.MovePosition(rigidBody.position + movement * (movementSpeed * Time.fixedDeltaTime));
     }
 
@@ -42,30 +62,84 @@ public class PlayerController : MonoBehaviour
         animator.SetFloat("InputX", moveValue.x);
         animator.SetFloat("InputY", moveValue.y);
         movement = moveValue.normalized;
-        // Vector2 newPosition = rigidBody.position + moveValue;
-        // this.transform.position = Vector2.MoveTowards(this.transform.position, newPosition, 10f * Time.deltaTime);
     }
-
-    void Move(Vector2 move)
+    
+    public void PutInHand(WeaponItem weapon)
     {
-            // Move the character by finding the target velocity
-            // Vector3 targetVelocity = new Vector2(move * 1f, rigidBody.linearVelocity.y);
-            // And then smoothing it out and applying it to the character
-            Vector2 newPosition = rigidBody.position + move;
-            rigidBody.MovePosition(newPosition);
-            // rigidBody.linearVelocity = Vector3.SmoothDamp(rigidBody.linearVelocity, targetVelocity, ref currVelocity, mMovementSmoothing);
+        if (activeWeapon == ActiveWeapon.PRIMARY)
+        {
+            if (primaryWeapon == null)
+            {
+                primaryWeapon = weapon;
+                EquipWeaponVisual(weapon);
+                return;
+            }
 
-            // // If the input is moving the player right and the player is facing left...
-            // if (move > 0 && !m_FacingRight)
-            // {
-            //     // ... flip the player.
-            //     Flip();
-            // }
-            // // Otherwise if the input is moving the player left and the player is facing right...
-            // else if (move < 0 && m_FacingRight)
-            // {
-            //     // ... flip the player.
-            //     Flip();
-            // }
+            if (secondaryWeapon == null)
+            {
+                secondaryWeapon = primaryWeapon;
+            }
+            else
+            {
+                DropWeapon(primaryWeapon);
+            }
+
+            primaryWeapon = weapon;
+            EquipWeaponVisual(weapon);
+        }
+        else
+        {
+            if (secondaryWeapon == null)
+            {
+                secondaryWeapon = weapon;
+                EquipWeaponVisual(weapon);
+                return;
+            }
+
+            if (primaryWeapon == null)
+            {
+                primaryWeapon = secondaryWeapon;
+            }
+            else
+            {
+                DropWeapon(secondaryWeapon);
+            }
+
+            secondaryWeapon = weapon;
+            EquipWeaponVisual(weapon);
+        }
     }
+    
+    private void DropWeapon(WeaponItem weapon)
+    {
+        if (weapon == null) return;
+
+        // Instantiate pickup prefab at player position
+        Instantiate(
+            weapon.weaponPrefab,
+            transform.position,
+            Quaternion.identity
+        );
+    }
+    
+    
+    private void EquipWeaponVisual(WeaponItem weapon)
+    {
+        if (weapon == null) return;
+
+        // Remove currently equipped visual
+        if (equippedWeaponObject != null)
+        {
+            Destroy(equippedWeaponObject);
+        }
+
+        equippedWeaponObject = Instantiate(
+            weapon.weaponPrefab,
+            mainHand.transform
+        );
+
+        equippedWeaponObject.transform.localPosition = Vector3.zero;
+        equippedWeaponObject.transform.localRotation = Quaternion.identity;
+    }
+    
 }
