@@ -8,21 +8,28 @@ public class Teleport : MonoBehaviour
 {
     [SerializeField] private Vector3 teleportTarget;
     [SerializeField] private bool fadeScreen = false;
-    private float fadeSpeed = 0.25f;
+    public float speedScale = 1f;
+    private float fadeSpeed = 0.01f;
     
     private GameObject player;
-    private Image blackOutImage;
     private Color blackOutColor = Color.black;
 
     private bool fade, fadeComplete;
+
+    public AnimationCurve Curve = new AnimationCurve(new Keyframe(0, 1),
+        new Keyframe(0.5f, 0.5f, -1.5f, -1.5f), new Keyframe(1, 0));
+    
+    private float alpha = 0f; 
+    private Texture2D texture;
+    private int direction = 0;
+    private float time = 0f;
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        texture = new Texture2D(1, 1);
+        texture.SetPixel(0, 0, new Color(blackOutColor.r, blackOutColor.g, blackOutColor.b, alpha));
         player = GameObject.Find("Player");
-        blackOutImage = GameObject.Find("Black Out").GetComponent<Image>();
-        blackOutColor.a = 0;
-        blackOutImage.color = blackOutColor;
     }
 
     public void OnTriggerEnter2D(Collider2D other)
@@ -31,27 +38,38 @@ public class Teleport : MonoBehaviour
         fade = true;
     }
 
-    // Update is called once per frame
-    void Update()
+    private void Update()
     {
-        if (fade)
+        if (direction == 0 && fade)
         {
-            blackOutColor.a -= Mathf.MoveTowards(blackOutColor.a, 0, fadeSpeed * Time.deltaTime);
-            if (blackOutColor.a > 0)
+            if (alpha >= 1f) // Fully faded out
             {
-                blackOutImage.color = blackOutColor;
-                fadeComplete = true;
+                alpha = 1f;
+                time = 0f;
+                direction = 1;
+                fade = false;
                 player.transform.position = teleportTarget;
             }
-        } else if (fadeComplete && fade)
-        {
-            blackOutColor.a -= Mathf.MoveTowards(blackOutColor.a, 1, fadeSpeed * Time.deltaTime);
-            if (blackOutColor.a <= 1)
+            else // Fully faded in
             {
-                blackOutImage.color = blackOutColor;
-                fadeComplete = false;
-                fade = false;
+                alpha = 0f;
+                time = 1f;
+                direction = -1;
             }
+                 
+        }
+    }
+    
+    private void OnGUI()
+    {
+        if (alpha > 0f) GUI.DrawTexture(new Rect(0, 0, Screen.width, Screen.height), texture);
+        if (direction != 0)
+        {
+            time += direction * Time.deltaTime * speedScale;
+            alpha = Curve.Evaluate(time);
+            texture.SetPixel(0, 0, new Color(blackOutColor.r, blackOutColor.g, blackOutColor.b, alpha));
+            texture.Apply();
+            if (alpha <= 0f || alpha >= 1f) direction = 0;
         }
     }
 }

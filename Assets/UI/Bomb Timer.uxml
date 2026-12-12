@@ -1,0 +1,8 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Image source="project://database/Assets/Sprites/Escape.ase?fileID=1923194456212230039&amp;guid=27950c33288677b4ab4e575aa3f5df11&amp;type=3#Escape" style="height: 84px;"/>
+    <ui:Label text="00:30.0000" name="Timer" style="align-self: center; -unity-font-definition: url(&quot;project://database/Assets/UI/Fonts/PixelText.ttf?fileID=12800000&amp;guid=295d84c967951b14db3e38509ee2e7d2&amp;type=3#PixelText&quot;); font-size: 72px; padding-top: 0; margin-top: 0;">
+        <Bindings>
+            <ui:DataBinding property="text" data-source-type="BombTimer, Assembly-CSharp" data-source-path="timeLeft" binding-mode="ToTarget" source-to-ui-converters="bomb"/>
+        </Bindings>
+    </ui:Label>
+</ui:UXML>
