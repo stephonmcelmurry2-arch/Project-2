@@ -15,6 +15,7 @@ GameObject:
   - component: {fileID: 8595687352156011411}
   - component: {fileID: 2164861445761617916}
   - component: {fileID: 8197373635007715691}
+  - component: {fileID: 901773228494989248}
   m_Layer: 0
   m_Name: Slime_Enemy
   m_TagString: Enemy
@@ -109,6 +110,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cb5a030389874280584a72c041333b71, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  maxHealth: 0
+  health: 0
+  damage: 0
+  damageType: 0
+  attackSpeed: 0.25
+  damageModifiers: []
 --- !u!61 &1875983583408149130
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -147,7 +154,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.57, y: 0.39}
+    oldSize: {x: 0.890625, y: 0.609375}
     newSize: {x: 0.57, y: 0.39}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -239,3 +246,25 @@ MonoBehaviour:
   m_EditorClassIdentifier: AstarPathfindingProject::Pathfinding.AIDestinationSetter
   version: 1
   target: {fileID: 0}
+--- !u!95 &901773228494989248
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5770628187192155180}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: b78130bb63298e74eb8cec54a2263d87, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0

@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: 4241161617721267294}
   m_Layer: 0
   m_Name: Flaming Sword
-  m_TagString: Untagged
+  m_TagString: Item
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -84,7 +84,7 @@ SpriteRenderer:
   m_SortingLayer: 6
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -965814409066590488, guid: 8c94b1caff2429943bf6c7f7f9a0c1e6, type: 3}
+  m_Sprite: {fileID: 4630252423693444936, guid: 8c94b1caff2429943bf6c7f7f9a0c1e6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -165,7 +165,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 38942bbbdbc8406bb93e08ad2fc12002, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WeaponItem
-  weaponTexture: {fileID: -965814409066590488, guid: 8c94b1caff2429943bf6c7f7f9a0c1e6, type: 3}
+  weaponTexture: {fileID: 4630252423693444936, guid: 8c94b1caff2429943bf6c7f7f9a0c1e6, type: 3}
   weaponName: Flaming Sword
   damage: 3
   weaponPrefab: {fileID: 4376178824997473759}
+  playerScale: {x: 0, y: 0, z: 0}
+  worldScale: {x: 0, y: 0, z: 0}
